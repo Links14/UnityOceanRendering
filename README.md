@@ -4,8 +4,7 @@ A real-time procedural ocean simulation built in Unity using handwritten HLSL.
 
 ## Demo
 
-<video src="./Ocean-Ver-A.0.mp4" width="640" height="220" controls></video>
-![](Ocean-Ver-A.0-Image.png)
+<video src="./Ocean-Ver-A.0.mp4" width="640" height="280" controls></video>
 
 ## Features
 
